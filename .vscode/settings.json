@@ -1,0 +1,17 @@
+{
+    // Use the TypeScript from node_modules (5.9.3), not the one bundled with
+    // the editor. Without this the editor can disagree with `pnpm build` about
+    // what compiles — the two would be running different compilers.
+    "typescript.tsdk": "node_modules/typescript/lib",
+    "typescript.enablePromptUseWorkspaceTsdk": true,
+
+    // The repo is Prettier-formatted;
+    // formatting on save keeps diffs to actual changes.
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+    "files.exclude": {
+        "**/dist": true,
+        "**/coverage": true
+    }
+}

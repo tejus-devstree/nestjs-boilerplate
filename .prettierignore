@@ -1,0 +1,15 @@
+# Dependencies & build output
+**/node_modules
+**/dist
+coverage
+
+# Lockfiles (managed by the package manager, not Prettier)
+pnpm-lock.yaml
+
+# Secrets / generated env & certs
+.env
+.env.*
+nginx/certs/
+
+# Prose — kept out of scope 
+**/*.md

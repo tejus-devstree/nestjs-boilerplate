@@ -1,0 +1,10 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Env holds secrets — commit .env.example instead
+.env
+.env.staging
+
+.DS_Store

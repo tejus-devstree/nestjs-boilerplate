@@ -1,0 +1,4 @@
+# Not a workspace — this file only records which transitive packages may run
+# install scripts. @scarf/scarf ships an analytics postinstall we skip.
+allowBuilds:
+  '@scarf/scarf': false
